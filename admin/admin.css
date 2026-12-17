@@ -1,0 +1,10 @@
+.cca-wrap table.widefat { margin-top: 10px; }
+.cca-status { padding: 2px 8px; border-radius: 3px; font-size: 12px; text-transform: uppercase; }
+.cca-status-idle { background: #eee; color: #555; }
+.cca-status-running { background: #fff3cd; color: #856404; }
+.cca-status-complete { background: #d4edda; color: #155724; }
+.cca-batch-result { margin-left: 10px; font-style: italic; color: #555; }
+.cca-error-banner { margin-top: 8px; padding: 8px 10px; background: #fbeaea; border-left: 4px solid #d63638; font-size: 12px; max-width: 500px; }
+.cca-error-line { margin-bottom: 4px; }
+.cca-toggle-crawl.cca-stop-state { background: #d63638; border-color: #d63638; color: #fff; }
+.cca-toggle-crawl.cca-stop-state:hover { background: #b32d2e; }
